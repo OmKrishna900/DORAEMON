@@ -1,0 +1,10 @@
+/* App root styles */
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  position: relative;
+  background-color: #020204;
+  overflow: hidden;
+  touch-action: manipulation;
+}
